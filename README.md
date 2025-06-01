@@ -1,6 +1,8 @@
 # CharlieTheSteak-Assets
 All the 3D assets and animations used in the once popular Charlie, The Steak iOS game.
 
+Due to the file size, all cached (pre-baked) simulations and any backup files had to be deleted. You might need to re-bake animations if you wish to have smooth playback and export, depending on your machine's performance.
+
 Before using any of the files released, please check the license. 
 
 ## License
